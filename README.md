@@ -1,6 +1,6 @@
 # Puanla
 
-QR kod ile açılan puanlama sayfaları.
+QR kod ve NFC kart ile açılan puanlama ve yönlendirme sayfaları. İşletmeye göre ayarlanabilir NFC kart çözümlerimizin temelidir: müşteri kartı telefona yaklaştırır, sayfa açılır, puan verir ya da yönlendirilir.
 
 ## Öne çıkanlar
 
